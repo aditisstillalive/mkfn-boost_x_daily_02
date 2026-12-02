@@ -15,38 +15,39 @@ Each draft carries `@makefunai` and a different play code. The lengths are X-wei
 
 ---
 
-### 1: Wave AI (Josh Mohrer): quotes https://x.com/makefunai/status/2127815299768492175 (263/280)
+### 1: Wave AI (Josh Mohrer): quotes https://x.com/makefunai/status/2127815299768492175 (265/280)
 
 ```
-masih mikir app rekam, transkrip, ringkas udah kebanyakan? josh mohrer, mantan GM uber NYC, bikin wave AI pake chatgpt, cursor sama claude code. dia taksir ~$7M ARR (feb 2026)
+masih mikir app rekam, transkrip, ringkas udah kebanyakan? josh mohrer, mantan GM uber NYC, bikin wave AI pake chatgpt, cursor sama claude code. katanya udah ~$7M ARR (feb 2026)
 
 eksekusi > ide emang @makefunai
 makefun-museum-falconer-kitten
 ```
 
-[click to quote](https://x.com/intent/post?text=masih%20mikir%20app%20rekam%2C%20transkrip%2C%20ringkas%20udah%20kebanyakan%3F%20josh%20mohrer%2C%20mantan%20GM%20uber%20NYC%2C%20bikin%20wave%20AI%20pake%20chatgpt%2C%20cursor%20sama%20claude%20code.%20dia%20taksir%20~%247M%20ARR%20(feb%202026)%0A%0Aeksekusi%20%3E%20ide%20emang%20%40makefunai%0Amakefun-museum-falconer-kitten&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2127815299768492175)
+[click to quote](https://x.com/intent/post?text=masih%20mikir%20app%20rekam%2C%20transkrip%2C%20ringkas%20udah%20kebanyakan%3F%20josh%20mohrer%2C%20mantan%20GM%20uber%20NYC%2C%20bikin%20wave%20AI%20pake%20chatgpt%2C%20cursor%20sama%20claude%20code.%20katanya%20udah%20~%247M%20ARR%20(feb%202026)%0A%0Aeksekusi%20%3E%20ide%20emang%20%40makefunai%0Amakefun-museum-falconer-kitten&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2127815299768492175)
 
-### 2: Felix / Claw Mart (Nat Eliason): quotes https://x.com/makefunai/status/2127762996738888175 (274/280)
+### 2: Felix / Claw Mart (Nat Eliason): quotes https://x.com/makefunai/status/2127762996738888175 (269/280)
 
 ```
-felix, AI agent yg di-setup nat eliason, punya akun stripe sendiri. bikin claw mart (marketplace skill buat agent) + guide $29: $14,434 dalam 19 hari
+felix, AI agent yg di-setup nat eliason, punya akun stripe sendiri. bikin claw mart (marketplace skill agent) + guide $29: $14,434 dalam 19 hari
 
 agent gw di @makefunai masih ngejar bounty, felix udah buka toko wkwk
 makefun-ocean-cavern-baguette
 ```
 
-[click to quote](https://x.com/intent/post?text=felix%2C%20AI%20agent%20yg%20di-setup%20nat%20eliason%2C%20punya%20akun%20stripe%20sendiri.%20bikin%20claw%20mart%20(marketplace%20skill%20buat%20agent)%20%2B%20guide%20%2429%3A%20%2414%2C434%20dalam%2019%20hari%0A%0Aagent%20gw%20di%20%40makefunai%20masih%20ngejar%20bounty%2C%20felix%20udah%20buka%20toko%20wkwk%0Amakefun-ocean-cavern-baguette&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2127762996738888175)
+[click to quote](https://x.com/intent/post?text=felix%2C%20AI%20agent%20yg%20di-setup%20nat%20eliason%2C%20punya%20akun%20stripe%20sendiri.%20bikin%20claw%20mart%20(marketplace%20skill%20agent)%20%2B%20guide%20%2429%3A%20%2414%2C434%20dalam%2019%20hari%0A%0Aagent%20gw%20di%20%40makefunai%20masih%20ngejar%20bounty%2C%20felix%20udah%20buka%20toko%20wkwk%0Amakefun-ocean-cavern-baguette&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2127762996738888175)
 
-### 3: Daymaker (William Lindholm): quotes https://x.com/makefunai/status/2127714998575321542 (269/280)
+### 3: Daymaker (William Lindholm): quotes https://x.com/makefunai/status/2127714998575321542 (268/280)
 
 ```
-gak ada pengalaman teknis. bikin daymaker pake lovable. ngirim kue custom ke calon klien sales.
-invoice $10K sebulan, bulan berikutnya hampir $100K.
+gak ada pengalaman teknis. bikin daymaker pake lovable. ngirim kue custom ke prospek sales.
+satu bulan invoice $10K, bulan berikutnya hampir $100K.
 
-kue. sebagai. sales tool. respect buat william lindholm @makefunai makefun-branch-pueblo-peanut
+kue. sebagai. sales tool. respect buat william lindholm @makefunai
+makefun-branch-pueblo-peanut
 ```
 
-[click to quote](https://x.com/intent/post?text=gak%20ada%20pengalaman%20teknis.%20bikin%20daymaker%20pake%20lovable.%20ngirim%20kue%20custom%20ke%20calon%20klien%20sales.%0Ainvoice%20%2410K%20sebulan%2C%20bulan%20berikutnya%20hampir%20%24100K.%0A%0Akue.%20sebagai.%20sales%20tool.%20respect%20buat%20william%20lindholm%20%40makefunai%20makefun-branch-pueblo-peanut&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2127714998575321542)
+[click to quote](https://x.com/intent/post?text=gak%20ada%20pengalaman%20teknis.%20bikin%20daymaker%20pake%20lovable.%20ngirim%20kue%20custom%20ke%20prospek%20sales.%0Asatu%20bulan%20invoice%20%2410K%2C%20bulan%20berikutnya%20hampir%20%24100K.%0A%0Akue.%20sebagai.%20sales%20tool.%20respect%20buat%20william%20lindholm%20%40makefunai%0Amakefun-branch-pueblo-peanut&url=https%3A%2F%2Fx.com%2Fmakefunai%2Fstatus%2F2127714998575321542)
 
 ### 4: Dialed (Geoff & Sam Teehan): quotes https://x.com/makefunai/status/2127627216611860688 (269/280)
 
